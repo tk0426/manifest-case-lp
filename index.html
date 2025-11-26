@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manifest Case</title>
+    <!-- 👇 這行就是救星！直接從網路引入 Tailwind 樣式庫 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* 額外修正一些字體設定，確保繁體中文好看 */
+      body {
+        font-family: 'SF Pro TC', 'SF Pro Text', 'PingFang TC', 'Heiti TC',
+          'Microsoft JhengHei', sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- 注意：這裡指向您的程式入口，根據您的檔案列表應該是 main.jsx -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
